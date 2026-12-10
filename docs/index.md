@@ -144,7 +144,7 @@ I am currently seeking new assignments in GIS analysis, Earth Observation, and c
     - Species distribution modeling (GLM, LASSO, Random Forest, GBM)
     - AlphaEarth satellite embeddings
     - Naturvärdesinventering (NVI) methodology
-    - Habitat mapping and fragmentation analysis
+    - Habitat suitability mapping
 
 </div>
 

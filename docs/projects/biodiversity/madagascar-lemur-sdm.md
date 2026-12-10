@@ -45,7 +45,8 @@
 ## Key Findings
 
 - Evaluated the contribution of all 64 AlphaEarth embedding dimensions as predictors
-- AlphaEarth embeddings improved model performance compared to bioclimate-only baselines
+- Best Madagascar-wide model for *Hapalemur meridionalis* was LASSO-regularized GLM (mean cross-validated AUC ≈ 0.89), closely followed by Random Forest and GBM
+- 10 m habitat suitability maps for four species in western Madagascar from AlphaEarth embeddings (kNN classifier in Google Earth Engine); performance evaluation of the embedding models is still pending
 - Produced habitat suitability maps for both species and study areas
 - Comparative analysis across Mandena and Sahamalaza datasets
 

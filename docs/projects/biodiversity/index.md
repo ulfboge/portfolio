@@ -11,7 +11,7 @@ Projects in species distribution modeling, nature value assessment, and biodiver
 
 Species Distribution Modeling for five lemur species using AlphaEarth embeddings and bioclimatic variables.
 
-`R` `Python` `biomod2` `AlphaEarth`
+`R` `Python` `Random Forest` `AlphaEarth`
 
 [View Project →](madagascar-lemur-sdm.md){ .md-button }
 </div>

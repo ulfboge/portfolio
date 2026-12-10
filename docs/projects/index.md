@@ -148,7 +148,7 @@ A Google Earth Engine App demonstrating satellite-based forest change monitoring
 
 Species Distribution Modeling for five lemur species in Madagascar using AlphaEarth satellite embeddings, SRTM, and WorldClim bioclimatic variables, with LASSO regularization and Random Forest.
 
-`R` `Python` `biomod2` `AlphaEarth`
+`R` `Python` `Random Forest` `AlphaEarth`
 
 [View Project →](biodiversity/madagascar-lemur-sdm.md){ .md-button }
 </div>

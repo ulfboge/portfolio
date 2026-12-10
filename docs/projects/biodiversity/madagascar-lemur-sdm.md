@@ -10,7 +10,7 @@
 **Species:** *Hapalemur meridionalis*, *Cheirogaleus medius*, *Lepilemur sahamalaza*, *Microcebus sambiranensis*, *Mirza zaza*  
 **Role:** Solo project  
 **Status:** Analysis complete  
-**Repository:** [github.com/ulfboge/movement_ecology](https://github.com/ulfboge/movement_ecology)
+**Repository:** [github.com/ulfboge/movement-ecology-sdm-madagascar](https://github.com/ulfboge/movement-ecology-sdm-madagascar)
 
 ---
 
@@ -27,7 +27,7 @@
 
 1. Compile species occurrence records with spatial filtering
 2. Extract predictor values at occurrence and background points
-3. Run ensemble SDM with LASSO regularization and Random Forest
+3. Fit and compare GLM, LASSO (glmnet), Random Forest and GBM models
 4. Compare performance: traditional bioclimatic vs. AlphaEarth embeddings
 5. Project habitat suitability maps for both study areas
 
@@ -35,7 +35,7 @@
 
 | Tool | Purpose |
 |------|---------|
-| R — biomod2 | Ensemble SDM modeling |
+| R — glmnet, randomForest, gbm | SDM model fitting and comparison |
 | R — sf, terra | Spatial data handling |
 | Python | AlphaEarth data preprocessing |
 | QGIS | Map production and validation |
@@ -53,4 +53,4 @@
 
 ## Links
 
-[View Code on GitHub](https://github.com/ulfboge/movement_ecology){ .md-button }
+[View Code on GitHub](https://github.com/ulfboge/movement-ecology-sdm-madagascar){ .md-button }

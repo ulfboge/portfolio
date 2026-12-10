@@ -14,7 +14,7 @@
 
 I am a GIS specialist and Earth Observation analyst with a background in biology and primate conservation. My work sits at the intersection of remote sensing, spatial data science, and environmental decision-making — primarily in carbon certification, forest change monitoring, and biodiversity assessment.
 
-I work with Google Earth Engine, QGIS, Python, and PostgreSQL/PostGIS to build reproducible analysis pipelines, land cover change maps, and MRV workflows for carbon standards including Gold Standard, VCS/VM0047, and Plan Vivo. I am the founder of [Komba GIS AB](https://komba-gis.se), a GIS consultancy focused on nature, forestry, and climate applications.
+I work with Google Earth Engine, QGIS, Python, and PostgreSQL/PostGIS to build reproducible analysis pipelines, land cover change maps, and MRV workflows for carbon standards including Gold Standard, VCS/VM0047, and Plan Vivo. I am the founder of Komba GIS AB, a GIS consultancy focused on nature, forestry, and climate applications.
 
 I am currently seeking new assignments in GIS analysis, Earth Observation, and carbon/nature-based solutions — based in Djursholm (Stockholm), Sweden with remote and field flexibility.
 
@@ -106,7 +106,7 @@ I am currently seeking new assignments in GIS analysis, Earth Observation, and c
     ---
 
     - Python — GeoPandas, Rasterio, NumPy, Pandas
-    - R — sf, terra, ggplot2, biomod2
+    - R — sf, terra, ggplot2, glmnet, randomForest
     - SQL — PostgreSQL + PostGIS
     - FME Form (in progress), GitHub Actions CI/CD
 
@@ -141,7 +141,7 @@ I am currently seeking new assignments in GIS analysis, Earth Observation, and c
 
     ---
 
-    - Species Distribution Modeling (MaxEnt / biomod2)
+    - Species distribution modeling (GLM, LASSO, Random Forest, GBM)
     - AlphaEarth satellite embeddings
     - Naturvärdesinventering (NVI) methodology
     - Habitat mapping and fragmentation analysis
@@ -154,4 +154,3 @@ I am currently seeking new assignments in GIS analysis, Earth Observation, and c
 
 [GitHub](https://github.com/ulfboge){ .md-button }
 [LinkedIn](https://linkedin.com/in/kombagis){ .md-button }
-[Komba GIS AB](https://komba-gis.se){ .md-button }
